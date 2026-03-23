@@ -10,7 +10,7 @@ class AboutDialog(QDialog):
         layout = QVBoxLayout(self)
         
         # 标题
-        title = QLabel("RPG Maker 资源优化工具 v0.91")
+        title = QLabel("RPG Maker 资源优化工具 v0.92")
         title.setAlignment(Qt.AlignCenter)
         title.setStyleSheet("font-size: 18px; font-weight: bold; margin-bottom: 10px;")
         layout.addWidget(title)

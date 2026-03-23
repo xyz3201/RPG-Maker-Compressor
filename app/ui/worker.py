@@ -325,7 +325,7 @@ class ProcessWorker(QThread):
         # 处理空文件夹：重建空文件夹
         if vid_enabled and (input_dir_orig / "Movies").exists() and not (output_dir / "Movies").exists():
              (output_dir / "Movies").mkdir(parents=True, exist_ok=True)
-             self.log_signal.emit("提示: 重建了空的 Movies 文件夹以保证兼容性")
+             self.log_signal.emit("提示: 重建 Movies 文件夹以保证兼容性")
 
         return success_count, saved_bytes
 

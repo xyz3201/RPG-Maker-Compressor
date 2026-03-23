@@ -21,7 +21,7 @@ def setup_logger(log_file_path: str, gui_signal_callback=None):
     if logger.hasHandlers():
         logger.handlers.clear()
 
-    # 1. 文件处理器 (使用追加模式，delay=True 避免导入时锁定文件)
+    # 1. 文件处理器 (使用追加模式)
     file_handler = logging.FileHandler(log_file_path, mode='a', encoding='utf-8', delay=True)
     file_format = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s')
     file_handler.setFormatter(file_format)

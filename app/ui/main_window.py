@@ -43,7 +43,7 @@ class LogTextEdit(QTextEdit):
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("RPG Maker资源优化工具 v0.91")
+        self.setWindowTitle("RPG Maker资源优化工具 v0.92")
         self.setMinimumSize(800, 600)
         
         # 状态变量
